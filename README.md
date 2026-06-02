@@ -1,4 +1,4 @@
-# winver7-replica
+# linuxver7
 
 A pixel-perfect, native Qt6/Python recreation of the classic Windows 7 "About Windows" (winver) dialog box, optimized for KDE Plasma 6 desktop customization.
 
